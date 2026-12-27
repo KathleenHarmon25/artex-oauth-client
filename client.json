@@ -1,0 +1,9 @@
+{
+  "client_id": "https://raw.githack.com/KathleenHarmon25/artex-oauth-client/main/client.json",
+  "client_name": "Rise MCP OAuth Test",
+  "redirect_uris": ["https://httpbin.org/get"],
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"],
+  "token_endpoint_auth_method": "none",
+  "scope": "openid profile email public_metadata offline_access"
+}
